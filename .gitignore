@@ -1,0 +1,9 @@
+secuencial/nbody_seq
+openmp/nbody_omp
+mpi/nbody_mpi
+cuda/.build/
+.venv-mpi/
+.venv-py/
+datos/
+*.o
+__pycache__/
