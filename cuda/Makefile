@@ -1,4 +1,4 @@
-# Prueba de la LÓGICA en CPU con g++ (sin GPU ni CUDA). En Colab se compila con nvcc (ver README).
+# Prueba de la LÓGICA en CPU con g++ (sin GPU ni CUDA). En Colab se compila con nvcc.
 CXX ?= g++
 PY  ?= $(CURDIR)/../.venv-py/bin/python
 EMU  = -std=c++17 -O2 -Wall -Wextra -Wno-unused-parameter -x c++ -include emulacion/emul.h -Iemulacion
